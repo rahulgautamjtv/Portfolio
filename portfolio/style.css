@@ -1,6 +1,6 @@
 /* ---------- Design tokens ---------- */
 :root{
-  --bg:#05070f; --navy:#0b1224; --text:#e8ecf8; --muted:#9aa4c0;
+  --bg:#05070f; --navy:#0b1224; --text:#F1F5F9; --muted:#9aa4c0;
   --green:#39ff88; --purple:#8b5cf6; --blue:#38bdf8;
   --glass:rgba(255,255,255,.045); --line:rgba(255,255,255,.1);
   --grad:linear-gradient(135deg,var(--purple),var(--green));
@@ -179,3 +179,101 @@ footer .socials{gap:1.4rem}footer .socials a:hover{color:var(--green)}
 .contact{transition:transform .3s,border-color .3s,box-shadow .3s}
 .contact:hover{transform:translateY(-5px);border-color:rgba(57,255,136,.42);box-shadow:0 25px 55px rgba(139,92,246,.2)}
 @media(prefers-reduced-motion:reduce){.btn.action-btn,.btn.action-btn::before,.btn-arrow,.resume-icon,.contact{transition:none!important}}
+
+
+
+/* ===== PREMIUM BLACK THEME - FINAL FIX ===== */
+
+/* Main Background */
+:root {
+  --bg: #080808;
+  --navy: #111111;
+
+  --text: #FFFFFF;
+  --muted: #C4C4C4;
+
+  --green: #76B7A5;
+  --purple: #8CA6B8;
+  --blue: #9BBBC8;
+
+  --glass: rgba(255,255,255,0.045);
+  --line: rgba(255,255,255,0.14);
+
+  --grad: linear-gradient(
+    135deg,
+    #76B7A5,
+    #A7B5C8
+  );
+}
+
+/* Full Website Background */
+html,
+body {
+  background: #080808 !important;
+  color: #FFFFFF !important;
+}
+
+/* All Main Text White */
+h1, h2, h3, h4, h5, h6,
+p, li, label, strong,
+small, span {
+  color: #FFFFFF;
+}
+
+/* Keep Gradient Text */
+.grad {
+  background: linear-gradient(
+    135deg,
+    #76B7A5,
+    #A7B5C8
+  ) !important;
+
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Hero Name Fix */
+.hero h1 {
+  color: #FFFFFF !important;
+}
+
+/* Description */
+.hero .lead,
+.card p,
+.about p,
+.contact li span {
+  color: #C4C4C4 !important;
+}
+
+/* Navbar */
+.nav {
+  background: rgba(8,8,8,0.96) !important;
+}
+
+/* Cards and Sections */
+.glass {
+  background: rgba(255,255,255,0.045) !important;
+  border-color: rgba(255,255,255,0.14);
+}
+
+/* Buttons */
+.btn.primary {
+  background: var(--grad);
+  color: #080808 !important;
+}
+
+/* Keep Accent Colors */
+.hello,
+.typed,
+.yr,
+.contact li a {
+  color: #76B7A5;
+}
+
+/* Remove Background Glow */
+.bg-glow {
+  display: none !important;
+}
+
+
