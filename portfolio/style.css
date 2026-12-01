@@ -1,6 +1,6 @@
 /* ---------- Design tokens ---------- */
 :root{
-  --bg:#080808f; --navy:#111111; --text:#e8ecf8; --muted:#9aa4c0;
+  --bg:#05070f; --navy:#0b1224; --text:#e8ecf8; --muted:#9aa4c0;
   --green:#39ff88; --purple:#8b5cf6; --blue:#38bdf8;
   --glass:rgba(255,255,255,.045); --line:rgba(255,255,255,.1);
   --grad:linear-gradient(135deg,var(--purple),var(--green));
